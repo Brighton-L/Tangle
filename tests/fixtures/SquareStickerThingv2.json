@@ -1,0 +1,304 @@
+{
+  "format": "tangle-custom-level",
+  "level": {
+    "adhesives": [
+      [
+        400.0,
+        0.0,
+        400.0,
+        20.0
+      ],
+      [
+        0.0,
+        140.0,
+        20.0,
+        280.0
+      ]
+    ],
+    "bodies": [
+      {
+        "mass": 1.0,
+        "p": [
+          200.0,
+          400.0
+        ],
+        "r": 16.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          440.0,
+          160.0
+        ],
+        "r": 16.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          200.0,
+          160.0
+        ],
+        "r": 16.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          440.0,
+          400.0
+        ],
+        "r": 16.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          400.0,
+          240.0
+        ],
+        "r": 16.0,
+        "sticky": true,
+        "sticky_strength": 2000.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          400.0,
+          280.0
+        ],
+        "r": 16.0,
+        "sticky": true,
+        "sticky_strength": 2000.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          400.0,
+          320.0
+        ],
+        "r": 16.0,
+        "sticky": true,
+        "sticky_strength": 2000.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          360.0,
+          280.0
+        ],
+        "r": 16.0
+      },
+      {
+        "mass": 1.0,
+        "p": [
+          320.0,
+          280.0
+        ],
+        "r": 16.0,
+        "target": true
+      }
+    ],
+    "death_pits": [],
+    "description": "Custom level",
+    "fans": [],
+    "goal": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "gravity_zones": [],
+    "hint": "",
+    "links": [
+      {
+        "a": 3.0,
+        "b": 1.0,
+        "breakable": true,
+        "length": 240.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 3.0,
+        "b": 0.0,
+        "breakable": true,
+        "length": 240.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 0.0,
+        "b": 2.0,
+        "breakable": true,
+        "length": 240.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 2.0,
+        "b": 1.0,
+        "breakable": true,
+        "length": 240.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 3.0,
+        "b": 8.0,
+        "breakable": true,
+        "length": 169.705627441406,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 2.0,
+        "b": 8.0,
+        "breakable": true,
+        "length": 169.705627441406,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 0.0,
+        "b": 8.0,
+        "breakable": true,
+        "length": 169.705627441406,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 8.0,
+        "b": 1.0,
+        "breakable": true,
+        "length": 169.705627441406,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 8.0,
+        "b": 7.0,
+        "breakable": true,
+        "force": 8750.0,
+        "length": 40.0,
+        "max": 400.0,
+        "min": 5.0,
+        "modifiers": [
+          "extendable",
+          "breakable"
+        ],
+        "speed": 100.0,
+        "type": "actuator"
+      },
+      {
+        "a": 7.0,
+        "b": 4.0,
+        "breakable": true,
+        "length": 56.5685424804688,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 7.0,
+        "b": 5.0,
+        "breakable": true,
+        "length": 40.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 7.0,
+        "b": 6.0,
+        "breakable": true,
+        "length": 56.5685424804688,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 6.0,
+        "b": 5.0,
+        "breakable": true,
+        "length": 40.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 5.0,
+        "b": 4.0,
+        "breakable": true,
+        "length": 40.0,
+        "modifiers": [
+          "breakable"
+        ]
+      },
+      {
+        "a": 8.0,
+        "b": 4.0,
+        "breakable": true,
+        "force": 8750.0,
+        "length": 89.4427185058594,
+        "max": 400.0,
+        "min": 35.7770874023438,
+        "modifiers": [
+          "extendable",
+          "breakable"
+        ],
+        "speed": 100.0,
+        "type": "actuator"
+      },
+      {
+        "a": 8.0,
+        "b": 6.0,
+        "breakable": true,
+        "force": 8750.0,
+        "length": 89.4427185058594,
+        "max": 400.0,
+        "min": 35.7770874023438,
+        "modifiers": [
+          "extendable",
+          "breakable"
+        ],
+        "speed": 100.0,
+        "type": "actuator"
+      }
+    ],
+    "mechanisms": {
+      "bindings": [],
+      "doors": [],
+      "gates": [],
+      "plates": [],
+      "switches": []
+    },
+    "moving_walls": [],
+    "pivots": [
+      {
+        "a": 4.0,
+        "angle": 0.927295218001612,
+        "b": 6.0,
+        "breakable": false,
+        "limits": false,
+        "max": 3.14159265358979,
+        "min": -3.14159265358979,
+        "p": 8.0,
+        "passive": false,
+        "speed": 12.0,
+        "torque": 100001.0
+      }
+    ],
+    "preset": "Snappy",
+    "ramps": [],
+    "ropes": [],
+    "sliding_joints": [],
+    "title": "SquareStickerThingv2",
+    "walls": []
+  },
+  "version": 1
+}

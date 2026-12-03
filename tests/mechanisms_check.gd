@@ -1,0 +1,48 @@
+extends SceneTree
+const World = preload("res://scripts/world.gd")
+const Mechanisms = preload("res://scripts/mechanisms.gd")
+var failed := 0
+func check(ok: bool, what: String) -> void:
+	print("%s %s" % ["PASS" if ok else "FAIL",what])
+	if not ok: failed += 1
+func _initialize() -> void:
+	var w := World.new()
+	var m := Mechanisms.new()
+	var a := w.add_body(Vector2(90,90),10,1,Color.WHITE)
+	var b := w.add_body(Vector2(110,90),10,2,Color.WHITE)
+	m.configure(w,{"plates":[{"id":"p","rect":[70,100,60,10],"threshold":2.5}],"switches":[{"id":"s","rect":[200,80,20,20],"mode":"toggle"}],"timers":[{"id":"t","source":"s","delay":0.1,"duration":0.3}],"doors":[{"id":"d","source":"p","rect":[300,100,20,80],"offset":[0,-100],"speed":100}]})
+	m.step(w,0.1)
+	check(m.signals.p and m.plates[0].weight == 3.0,"plate sums weight of multiple objects")
+	check(m.doors[0].fraction > 0,"plate signal opens door")
+	w.bodies[a].p = Vector2(210,90)
+	m.step(w,0.05)
+	check(not m.signals.p and m.signals.s and not m.signals.t,"toggle contact and delayed timer")
+	m.step(w,0.1)
+	check(m.signals.s and m.signals.t,"sustained contact does not retrigger; timer activates")
+	for i in 4: m.step(w,0.1)
+	check(not m.signals.t,"timer resets after duration")
+	w.bodies[a].p = Vector2(150,50)
+	m.step(w,0.1)
+	w.bodies[a].p = Vector2(210,90)
+	m.step(w,0.1)
+	check(not m.signals.s,"second contact toggles switch off")
+	var test := World.new()
+	var mech := Mechanisms.new()
+	mech.configure(test,{"plates":[{"id":"p","rect":[0,400,30,10],"threshold":1}],"doors":[{"id":"d","source":"p","rect":[300,100,20,80],"offset":[0,-100],"speed":100}]})
+	mech.doors[0].fraction = 1.0
+	test.walls[0] = Rect2(300,0,20,80)
+	test.add_body(Vector2(310,90),10,1,Color.WHITE)
+	mech.step(test,0.1)
+	check(mech.doors[0].blocked and mech.doors[0].fraction == 1,"door stops before closing into body")
+	var gate := World.new()
+	gate.one_way_gates.append({"rect":Rect2(200,0,10,400),"normal":Vector2.RIGHT})
+	var ball := gate.add_body(Vector2(180,100),5,1,Color.WHITE)
+	gate.bodies[ball].gravity = 0.0
+	gate.bodies[ball].v = Vector2(100,0)
+	for i in 60: gate.step(1.0/120,-1,0)
+	var through: bool = gate.bodies[ball].p.x > 215
+	gate.bodies[ball].v = Vector2(-100,0)
+	for i in 120: gate.step(1.0/120,-1,0)
+	check(through and gate.bodies[ball].p.x >= 214.0,"one-way gate admits forward body and blocks reverse")
+	print("RESULT: %d failure(s)" % failed)
+	quit(1 if failed else 0)

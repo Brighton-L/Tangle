@@ -1,0 +1,207 @@
+[
+  {
+    "title": "Pulse",
+    "description": "Pump the swing with hold and release.",
+    "hint": "Select gold. Hold W to contract; release to return the string to rest.",
+    "preset": "Snappy",
+    "pulse_in_speed": 160,
+    "pulse_out_speed": 150,
+    "goal": [
+      430,
+      190,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          260,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          260,
+          300
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 210,
+        "min": 120,
+        "max": 340
+      }
+    ],
+    "walls": [
+      [
+        345,
+        270,
+        40,
+        150
+      ]
+    ]
+  },
+  {
+    "title": "Squeeze",
+    "description": "Compact the network to fit the opening.",
+    "hint": "Select gold and hold W to compact; Shift-select blue circles and push right.",
+    "preset": "Snappy",
+    "goal": [
+      760,
+      205,
+      34
+    ],
+    "bodies": [
+      {
+        "p": [
+          160,
+          200
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          160,
+          125
+        ],
+        "r": 16
+      },
+      {
+        "p": [
+          160,
+          275
+        ],
+        "r": 16
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 75,
+        "min": 25,
+        "max": 110
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "length": 75,
+        "min": 25,
+        "max": 110
+      }
+    ],
+    "walls": [
+      [
+        390,
+        0,
+        25,
+        165
+      ],
+      [
+        390,
+        235,
+        25,
+        215
+      ]
+    ],
+    "gravity_zones": [
+      {
+        "rect": [
+          0,
+          0,
+          800,
+          450
+        ],
+        "gravity": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Interlock",
+    "description": "Move the obstructing network to free gold's route.",
+    "hint": "Select blue and hold S + D to swing its string aside; then guide gold right.",
+    "preset": "Snappy",
+    "goal": [
+      525,
+      300,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          100
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            700,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          350,
+          80
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          350,
+          340
+        ],
+        "r": 20,
+        "rail": [
+          [
+            350,
+            340
+          ],
+          [
+            650,
+            340
+          ]
+        ]
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 200,
+        "min": 160,
+        "max": 550
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "length": 260,
+        "min": 180,
+        "max": 450
+      }
+    ],
+    "walls": []
+  }
+]

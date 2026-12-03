@@ -1,0 +1,47 @@
+[
+  {
+    "seconds": 15.0,
+    "strategy": "idle",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "target W",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all W",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all S",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all A",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all D",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all W+A",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all W+D",
+    "won": false
+  },
+  {
+    "seconds": 15.0,
+    "strategy": "all W+S",
+    "won": false
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "title": "Glancing Blow",
+  "description": "Transfer upward momentum through a tethered object in zero gravity.",
+  "hint": "Zero gravity. Give blue momentum; watch where its tether redirects the swing.",
+  "preset": "Snappy",
+  "goal": [
+    520,
+    120,
+    25
+  ],
+  "bodies": [
+    {
+      "p": [
+        350,
+        100
+      ],
+      "fixed": true
+    },
+    {
+      "p": [
+        200,
+        250
+      ],
+      "r": 18,
+      "mass": 1
+    },
+    {
+      "p": [
+        480,
+        210
+      ],
+      "r": 16,
+      "mass": 1,
+      "target": true
+    }
+  ],
+  "ropes": [
+    {
+      "a": 0,
+      "b": 1,
+      "length": 213,
+      "min": 140,
+      "max": 260
+    }
+  ],
+  "gravity_zones": [
+    {
+      "rect": [
+        0,
+        0,
+        800,
+        420
+      ],
+      "gravity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "walls": []
+}

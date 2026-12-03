@@ -1,0 +1,153 @@
+[
+  {
+    "title": "First Tug",
+    "description": "Open the shutter, then swing gold into the goal.",
+    "hint": "Push blue left into the switch. Then select gold and swing through.",
+    "goal": [
+      335,
+      205,
+      24
+    ],
+    "bodies": [
+      {
+        "p": [
+          230,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          230,
+          300
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          550,
+          400
+        ],
+        "r": 18,
+        "mass": 1
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 210,
+        "min": 120,
+        "max": 340
+      }
+    ],
+    "walls": [
+      [
+        355,
+        360,
+        25,
+        60
+      ]
+    ],
+    "solution": [
+      "Select blue and push left into the amber switch to open the shutter.",
+      "Select gold; push right, then reel in to swing into the goal beyond the door."
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "open",
+          "rect": [
+            410,
+            385,
+            24,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "open",
+          "rect": [
+            285,
+            100,
+            40,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "id": 1
+  },
+  {
+    "title": "Two Strings",
+    "description": "Give the two ropes slack to reach around the wall.",
+    "hint": "Select gold. Let out both ropes before pushing right, then reel up.",
+    "goal": [
+      545,
+      245,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          400,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          525,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          400,
+          315
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 2,
+        "length": 250,
+        "min": 145,
+        "max": 440
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 280,
+        "min": 145,
+        "max": 440
+      }
+    ],
+    "walls": [
+      [
+        490,
+        320,
+        30,
+        100
+      ]
+    ],
+    "solution": [
+      "Select gold and hold S to extend both ropes.",
+      "Push right and reel in to rise past the wall into the goal."
+    ],
+    "id": 3
+  }
+]

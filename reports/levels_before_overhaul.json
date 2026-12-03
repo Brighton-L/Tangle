@@ -1,0 +1,3246 @@
+[
+  {
+    "title": "First Tug",
+    "description": "Lift the gold circle into the goal.",
+    "hint": "Select the gold circle, then hold W or Up.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Swing",
+    "description": "Build momentum to reach the goal at the side.",
+    "hint": "Reel out and in as the circle swings.",
+    "goal": [
+      375,
+      205,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          410,
+          270
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 235,
+        "min": 120,
+        "max": 320
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Two Strings",
+    "description": "Steer the target between two anchors.",
+    "hint": "Select gold to reel both connected strings together.",
+    "goal": [
+      400,
+      210,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          275,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          525,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          400,
+          315
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 2,
+        "length": 280,
+        "min": 145,
+        "max": 330
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 280,
+        "min": 145,
+        "max": 330
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Passenger",
+    "description": "Lift the target through a second, unreelable-length tether.",
+    "hint": "Select blue and reel in; it carries the gold circle.",
+    "goal": [
+      300,
+      235,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          245
+        ],
+        "r": 20,
+        "mass": 2
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 180,
+        "min": 80,
+        "max": 280
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 65,
+        "min": 65,
+        "max": 65
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Around the Wall",
+    "description": "Raise the target alongside the ledge.",
+    "hint": "Reel in to lift clear of the obstacle.",
+    "goal": [
+      300,
+      180,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 245,
+        "min": 80,
+        "max": 330
+      }
+    ],
+    "walls": [
+      [
+        320,
+        245,
+        110,
+        175
+      ]
+    ]
+  },
+  {
+    "title": "Updraft",
+    "description": "Use upward air to help lift the target.",
+    "hint": "The blue region applies an upward force to circles and rope.",
+    "goal": [
+      300,
+      175,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          300
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 235,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": [],
+    "fans": [
+      {
+        "rect": [
+          230,
+          180,
+          140,
+          220
+        ],
+        "force": [
+          0,
+          -350
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Float",
+    "description": "A buoyant carrier lifts its passenger.",
+    "hint": "Select blue and reel in to help it lift gold.",
+    "goal": [
+      300,
+      235,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          245
+        ],
+        "r": 20,
+        "mass": 2,
+        "buoyancy": 900
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 180,
+        "min": 80,
+        "max": 280
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 65,
+        "min": 65,
+        "max": 65
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Sideways",
+    "description": "Reel inside a sideways-gravity field.",
+    "hint": "Purple regions redirect gravity for both circles and rope.",
+    "goal": [
+      380,
+      210,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          300
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 235,
+        "min": 85,
+        "max": 330
+      }
+    ],
+    "walls": [],
+    "gravity_zones": [
+      {
+        "rect": [
+          180,
+          80,
+          350,
+          330
+        ],
+        "gravity": [
+          450,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "title": "On Rails",
+    "description": "Lift a target constrained to a vertical track.",
+    "hint": "The gold slider can travel only along its rail.",
+    "goal": [
+      300,
+      175,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          300
+        ],
+        "r": 16,
+        "target": true,
+        "rail": [
+          [
+            300,
+            140
+          ],
+          [
+            300,
+            350
+          ]
+        ]
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 235,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Push and Pull",
+    "description": "Move the target through a rigid link.",
+    "hint": "Reel the rope to lift the blue circle and its linked passenger.",
+    "goal": [
+      300,
+      235,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          245
+        ],
+        "r": 20,
+        "mass": 2
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 180,
+        "min": 80,
+        "max": 280
+      }
+    ],
+    "links": [
+      {
+        "a": 1,
+        "b": 2,
+        "length": 65
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Round and Round",
+    "description": "Use a rotating attachment to lift the target.",
+    "hint": "The anchor moves around its circular track; reel while it turns.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true,
+        "rotor": {
+          "center": [
+            300,
+            95
+          ],
+          "radius": 30,
+          "phase": -1.57,
+          "speed": 0.7
+        }
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Moving Target",
+    "description": "Lift past a moving barrier.",
+    "hint": "Time your lift as the wall moves aside.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": [],
+    "moving_walls": [
+      {
+        "rect": [
+          365,
+          245,
+          70,
+          100
+        ],
+        "offset": [
+          110,
+          0
+        ],
+        "speed": 0.3
+      }
+    ]
+  },
+  {
+    "title": "Sticky Situation",
+    "description": "Move a sticky circle near an adhesive surface.",
+    "hint": "Pink surfaces catch sticky circles; strong force can release them.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true,
+        "sticky": true,
+        "sticky_strength": 1800
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": [],
+    "adhesives": [
+      [
+        385,
+        235,
+        90,
+        14
+      ]
+    ]
+  },
+  {
+    "title": "Stretch",
+    "description": "Lift with an elastic string.",
+    "hint": "The purple-marked string stretches and stores energy.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330,
+        "type": "elastic",
+        "compliance": 1.5e-05
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Snap",
+    "description": "A fragile tether may break under load.",
+    "hint": "The ! rope turns red as its overload timer fills.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330,
+        "type": "breakable",
+        "break_force": 1200,
+        "break_delay": 0.25
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "The Hammock",
+    "description": "A separate network can support the target.",
+    "hint": "The lower green bridge and the target rope are separate networks.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          180,
+          330
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          420,
+          330
+        ],
+        "fixed": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "length": 250,
+        "min": 240,
+        "max": 290
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Divide and Conquer",
+    "description": "Split a connected network.",
+    "hint": "The fragile connector changes network membership when it snaps.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          460,
+          95
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          460,
+          260
+        ],
+        "r": 18
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "length": 165,
+        "min": 90,
+        "max": 230
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "length": 150,
+        "min": 100,
+        "max": 200,
+        "type": "breakable",
+        "break_force": 500,
+        "break_delay": 0.3
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Counterweight",
+    "description": "Lift a heavy carrier and its linked passenger.",
+    "hint": "The heavier circle needs more force to accelerate.",
+    "goal": [
+      300,
+      235,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          245
+        ],
+        "r": 20,
+        "mass": 4
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 180,
+        "min": 80,
+        "max": 280
+      }
+    ],
+    "links": [
+      {
+        "a": 1,
+        "b": 2,
+        "length": 65
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "The Machine",
+    "description": "Coordinate a rail and turning attachment.",
+    "hint": "The target follows its rail while its anchor turns.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true,
+        "rotor": {
+          "center": [
+            300,
+            90
+          ],
+          "radius": 25,
+          "phase": -1.57,
+          "speed": 0.6
+        }
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true,
+        "rail": [
+          [
+            300,
+            145
+          ],
+          [
+            300,
+            350
+          ]
+        ]
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 230,
+        "min": 75,
+        "max": 330
+      }
+    ],
+    "walls": []
+  },
+  {
+    "title": "Tangle",
+    "description": "Combine moving forces and two connected strings.",
+    "hint": "Select gold to reel both ropes; use air and gravity to steer.",
+    "goal": [
+      300,
+      170,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          260,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          340,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          295
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 2,
+        "length": 235,
+        "min": 90,
+        "max": 330
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 235,
+        "min": 90,
+        "max": 330,
+        "type": "elastic",
+        "compliance": 1e-05
+      }
+    ],
+    "walls": [],
+    "fans": [
+      {
+        "rect": [
+          220,
+          240,
+          160,
+          160
+        ],
+        "force": [
+          0,
+          -200
+        ]
+      }
+    ],
+    "gravity_zones": [
+      {
+        "rect": [
+          400,
+          120,
+          140,
+          250
+        ],
+        "gravity": [
+          -250,
+          400
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Lock",
+    "description": "Push the weight onto the plate, then guide the target through the timed door.",
+    "hint": "Push blue onto the plate. Select gold, then hold S + D.",
+    "goal": [
+      620,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ],
+      [
+        370,
+        355,
+        20,
+        65
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "plate",
+          "rect": [
+            255,
+            420,
+            110,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "timers": [
+        {
+          "id": "timer",
+          "source": "plate",
+          "delay": 0.1,
+          "duration": 20
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "timer",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Push the heavy blue circle right until it rests on the plate against the low stop.",
+      "Once the door opens, select the gold target; hold S and D to travel along the rail to the goal."
+    ]
+  },
+  {
+    "title": "The Updraft Switch",
+    "description": "Strike the switch to clear the shutter and start the fan.",
+    "hint": "Push blue into the switch; then select gold and steer right as the fan lifts it.",
+    "goal": [
+      580,
+      180,
+      40
+    ],
+    "bodies": [
+      {
+        "p": [
+          480,
+          80
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          480,
+          340
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 270,
+        "min": 270,
+        "max": 400
+      }
+    ],
+    "walls": [],
+    "fans": [
+      {
+        "rect": [
+          430,
+          125,
+          100,
+          295
+        ],
+        "force": [
+          0,
+          -800
+        ]
+      }
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "switch",
+          "rect": [
+            245,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "shutter",
+          "source": "switch",
+          "rect": [
+            420,
+            220,
+            120,
+            18
+          ],
+          "offset": [
+            150,
+            0
+          ],
+          "speed": 200
+        }
+      ],
+      "bindings": [
+        {
+          "source": "switch",
+          "kind": "fan",
+          "index": 0
+        }
+      ]
+    },
+    "solution": [
+      "Push the blue circle into the amber switch.",
+      "Select the gold circle and push right as the fan lifts it through the open shutter to the goal."
+    ]
+  },
+  {
+    "title": "Double Key",
+    "description": "Strike both switches in opposite directions to release the door.",
+    "hint": "Push blue right, then left. Select gold and hold S + D.",
+    "goal": [
+      620,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          200,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "right",
+          "rect": [
+            300,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        },
+        {
+          "id": "left",
+          "rect": [
+            70,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "logic": [
+        {
+          "id": "both",
+          "op": "all",
+          "sources": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "both",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Push the blue circle right into the right switch.",
+      "Reverse it and push left into the other switch, opening the door.",
+      "Select gold; hold S + D to move along the rail through the doorway."
+    ]
+  },
+  {
+    "title": "The Relay",
+    "description": "Open the first door with a weight; send the target through a switch to open the second.",
+    "hint": "Push blue onto the plate. Guide gold through the amber switch and both doors.",
+    "goal": [
+      675,
+      300,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 610
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ],
+      [
+        370,
+        355,
+        20,
+        65
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "plate",
+          "rect": [
+            255,
+            420,
+            110,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "timers": [
+        {
+          "id": "timer",
+          "source": "plate",
+          "delay": 0.1,
+          "duration": 20
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "timer",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        },
+        {
+          "id": "second",
+          "source": "relay",
+          "rect": [
+            540,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ],
+      "switches": [
+        {
+          "id": "relay",
+          "rect": [
+            455,
+            280,
+            24,
+            40
+          ],
+          "mode": "once"
+        }
+      ]
+    },
+    "solution": [
+      "Push blue onto the pressure plate to start the first timed door.",
+      "Select gold and guide it right through the amber switch.",
+      "The switch opens the second door; continue right to the goal."
+    ]
+  },
+  {
+    "title": "Two Weights",
+    "description": "Use weights on opposite sides to hold two plates, then move the target through.",
+    "hint": "Push the left blue weight right and the right blue weight left; then move gold.",
+    "goal": [
+      620,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      },
+      {
+        "p": [
+          700,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ],
+      [
+        370,
+        355,
+        20,
+        65
+      ],
+      [
+        490,
+        355,
+        20,
+        65
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "left",
+          "rect": [
+            255,
+            420,
+            110,
+            10
+          ],
+          "threshold": 1.5
+        },
+        {
+          "id": "right",
+          "rect": [
+            510,
+            420,
+            100,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "both",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ],
+      "logic": [
+        {
+          "id": "both",
+          "op": "all",
+          "sources": [
+            "left",
+            "right"
+          ]
+        }
+      ]
+    },
+    "solution": [
+      "Push the left weight right onto the left plate.",
+      "Push the right weight left onto the right plate; the two plates open the door.",
+      "Select the target; hold S and D to move through."
+    ]
+  },
+  {
+    "title": "Rising Signal",
+    "description": "Use a floor weight to power an updraft; the rising target opens its own exit.",
+    "hint": "Push blue left into the switch, then right onto the plate. Guide the rising target.",
+    "goal": [
+      625,
+      180,
+      40
+    ],
+    "bodies": [
+      {
+        "p": [
+          480,
+          80
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          480,
+          340
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          150,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 270,
+        "min": 270,
+        "max": 420
+      }
+    ],
+    "walls": [
+      [
+        330,
+        355,
+        20,
+        65
+      ]
+    ],
+    "fans": [
+      {
+        "rect": [
+          420,
+          120,
+          120,
+          300
+        ],
+        "force": [
+          0,
+          -800
+        ]
+      }
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "power",
+          "rect": [
+            220,
+            420,
+            105,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "switches": [
+        {
+          "id": "safety",
+          "rect": [
+            30,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        },
+        {
+          "id": "exit",
+          "rect": [
+            455,
+            220,
+            50,
+            20
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "exit",
+          "rect": [
+            555,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ],
+      "bindings": [
+        {
+          "source": "fan_ready",
+          "kind": "fan",
+          "index": 0
+        }
+      ],
+      "logic": [
+        {
+          "id": "fan_ready",
+          "op": "all",
+          "sources": [
+            "safety",
+            "power"
+          ]
+        }
+      ]
+    },
+    "solution": [
+      "Push blue left into the safety switch, then right onto the floor plate to power the fan.",
+      "Allow the fan to lift gold into the amber exit switch, opening the door.",
+      "Select gold, then reel out and push right into the goal."
+    ]
+  },
+  {
+    "title": "Westbound",
+    "description": "Open the shutter, then guide the target left through the one-way gate.",
+    "hint": "Push blue left into the switch. Select gold, then hold S + A.",
+    "goal": [
+      180,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          655,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          655,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            100,
+            300
+          ],
+          [
+            655,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          700,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "unlock",
+          "rect": [
+            550,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "unlock",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ],
+      "gates": [
+        {
+          "rect": [
+            485,
+            240,
+            6,
+            120
+          ],
+          "direction": [
+            -1,
+            0
+          ]
+        }
+      ]
+    },
+    "solution": [
+      "Push blue left to strike the switch and open the shutter.",
+      "Select gold, then reel out and push left through the gate and shutter into the goal."
+    ]
+  },
+  {
+    "title": "Lower the Latch",
+    "description": "Lower a tethered weight to hold the plate, then guide the target through.",
+    "hint": "Select blue and hold S; then select gold and hold S + D.",
+    "goal": [
+      620,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          290,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          290,
+          255
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "length": 145,
+        "min": 100,
+        "max": 330
+      }
+    ],
+    "links": [
+      {
+        "a": 0,
+        "b": 2,
+        "length": 145
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "plate",
+          "rect": [
+            255,
+            420,
+            70,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "plate",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Select the blue weight and reel it out until blue settles on the plate.",
+      "Select gold, then reel out while pushing right through the open door."
+    ]
+  },
+  {
+    "title": "The High Arc",
+    "category": "Elegant",
+    "preset": "Snappy",
+    "description": "Swing gold above the wall into the goal.",
+    "hint": "Select gold. Push right to swing, then reel in as it rises.",
+    "goal": [
+      390,
+      175,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          260,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          260,
+          300
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 210,
+        "min": 120,
+        "max": 340
+      }
+    ],
+    "walls": [
+      [
+        345,
+        270,
+        40,
+        150
+      ]
+    ],
+    "solution": [
+      "Push the target right to build a swing.",
+      "Reel in during the rising arc so it clears the wall and overlaps the goal."
+    ]
+  },
+  {
+    "title": "Elastic Return",
+    "category": "Elegant",
+    "preset": "Snappy",
+    "description": "Stretch the violet string, then let it carry gold back.",
+    "hint": "Pull gold left to store energy; release the controls and watch the return.",
+    "goal": [
+      490,
+      255,
+      24
+    ],
+    "bodies": [
+      {
+        "p": [
+          350,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          260,
+          260
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 160,
+        "min": 100,
+        "max": 250,
+        "type": "elastic",
+        "compliance": 3e-05
+      }
+    ],
+    "walls": [],
+    "solution": [
+      "Push gold left to stretch the elastic rope.",
+      "Release the controls and let the stored energy carry it back across to the goal."
+    ]
+  },
+  {
+    "title": "Domino Swing",
+    "category": "Combination",
+    "preset": "Snappy",
+    "description": "Swing the heavy ball into the slider to release the shutter.",
+    "hint": "Select the large blue ball and push right; then guide gold to the goal.",
+    "goal": [
+      645,
+      280,
+      32
+    ],
+    "bodies": [
+      {
+        "p": [
+          220,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          220,
+          350
+        ],
+        "r": 24,
+        "mass": 3
+      },
+      {
+        "p": [
+          335,
+          340
+        ],
+        "r": 18,
+        "mass": 1,
+        "rail": [
+          [
+            335,
+            340
+          ],
+          [
+            485,
+            340
+          ]
+        ]
+      },
+      {
+        "p": [
+          120,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          120,
+          280
+        ],
+        "r": 16,
+        "target": true,
+        "rail": [
+          [
+            120,
+            280
+          ],
+          [
+            700,
+            280
+          ]
+        ]
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 260,
+        "min": 160,
+        "max": 320
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "length": 190,
+        "min": 150,
+        "max": 600
+      }
+    ],
+    "links": [
+      {
+        "a": 0,
+        "b": 3,
+        "length": 100
+      }
+    ],
+    "walls": [
+      [
+        0,
+        60,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "relay",
+          "rect": [
+            420,
+            315,
+            20,
+            50
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "relay",
+          "rect": [
+            520,
+            80,
+            20,
+            340
+          ],
+          "offset": [
+            0,
+            -350
+          ],
+          "speed": 240
+        }
+      ]
+    },
+    "solution": [
+      "Select the heavy suspended ball and push it into the slider to strike the switch.",
+      "Select gold and hold S + D to pass the opened shutter and reach the goal."
+    ]
+  },
+  {
+    "title": "The Catch",
+    "category": "Elegant",
+    "preset": "Snappy",
+    "description": "Catch gold on a rope from another network, then lift it.",
+    "hint": "Let gold land on the green rope. Select blue and reel to lift the bridge.",
+    "goal": [
+      520,
+      160,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          220,
+          200
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          580,
+          250
+        ],
+        "r": 16,
+        "mass": 1,
+        "rail": [
+          [
+            580,
+            120
+          ],
+          [
+            580,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          580,
+          70
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          400,
+          120
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 370,
+        "min": 350,
+        "max": 400
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "length": 180,
+        "min": 50,
+        "max": 250
+      }
+    ],
+    "walls": [],
+    "solution": [
+      "Allow the target to land on the rope from the separate network.",
+      "Select the blue slider and reel to raise the supporting rope, then nudge gold toward the goal."
+    ]
+  },
+  {
+    "title": "Rebound",
+    "category": "Elegant",
+    "preset": "Snappy",
+    "description": "Swing right into the wall, then catch the return arc.",
+    "hint": "Push gold right, release, and reel as it swings back left.",
+    "goal": [
+      220,
+      210,
+      30
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          90
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          300
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 210,
+        "min": 130,
+        "max": 300
+      }
+    ],
+    "walls": [
+      [
+        370,
+        260,
+        26,
+        160
+      ]
+    ],
+    "solution": [
+      "Push gold right into the wall.",
+      "Release the push and reel in as it rebounds left toward the goal."
+    ]
+  },
+  {
+    "title": "The Split",
+    "category": "Advanced",
+    "preset": "Snappy",
+    "description": "Break the target tether, open the shutter, and send gold through.",
+    "hint": "Reel gold until the fragile string snaps; then push blue into the switch.",
+    "goal": [
+      655,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 100,
+        "max": 240,
+        "type": "breakable",
+        "break_force": 40,
+        "break_delay": 0.35
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "switch",
+          "rect": [
+            260,
+            385,
+            24,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "switch",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Select gold and reel until its fragile tether breaks.",
+      "Push blue right into the switch to open the door.",
+      "Select gold and push it right along the rail into the goal."
+    ]
+  },
+  {
+    "title": "Counterbalance",
+    "category": "Combination",
+    "preset": "Snappy",
+    "description": "Lift a hanging passenger with its heavier carrier, then swing across.",
+    "hint": "Select the large blue carrier to reel up; then select gold and push right.",
+    "goal": [
+      410,
+      225,
+      32
+    ],
+    "bodies": [
+      {
+        "p": [
+          300,
+          65
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          300,
+          245
+        ],
+        "r": 20,
+        "mass": 3
+      },
+      {
+        "p": [
+          300,
+          310
+        ],
+        "r": 16,
+        "target": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 180,
+        "min": 80,
+        "max": 280
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "length": 65,
+        "min": 65,
+        "max": 65
+      }
+    ],
+    "walls": [],
+    "solution": [
+      "Select blue and reel in to lift the target through their connecting string.",
+      "Select gold and push right to swing the pair toward the goal."
+    ]
+  },
+  {
+    "title": "The Detour",
+    "description": "Send the weight away from the goal before opening the way.",
+    "hint": "Push blue left into the first switch, then right into the second.",
+    "goal": [
+      655,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          100,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          100,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            100,
+            300
+          ],
+          [
+            700,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          250,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 620
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ]
+    ],
+    "mechanisms": {
+      "switches": [
+        {
+          "id": "right",
+          "rect": [
+            340,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        },
+        {
+          "id": "left",
+          "rect": [
+            145,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        }
+      ],
+      "logic": [
+        {
+          "id": "both",
+          "op": "all",
+          "sources": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "both",
+          "rect": [
+            430,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Push blue left, away from the goal, to hit the left switch.",
+      "Reverse and push it right into the second switch.",
+      "Select gold and hold S + D to pass through the door."
+    ],
+    "category": "Combination",
+    "preset": "Snappy"
+  },
+  {
+    "title": "Clockwork",
+    "description": "Trip a timed gate and cross as the moving wall descends.",
+    "hint": "Push blue onto the plate; steer gold through the gate and moving wall.",
+    "goal": [
+      620,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          100,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ],
+      [
+        370,
+        355,
+        20,
+        65
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "plate",
+          "rect": [
+            255,
+            420,
+            110,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "timers": [
+        {
+          "id": "timer",
+          "source": "plate",
+          "delay": 0.1,
+          "duration": 9
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "timer",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ]
+    },
+    "solution": [
+      "Push blue onto the plate to start the timed door.",
+      "Select gold and hold S + D, passing the door and moving wall before the timer ends."
+    ],
+    "category": "Combination",
+    "preset": "Snappy",
+    "moving_walls": [
+      {
+        "rect": [
+          505,
+          315,
+          24,
+          105
+        ],
+        "offset": [
+          0,
+          105
+        ],
+        "speed": 0.22
+      }
+    ]
+  },
+  {
+    "title": "The Elevator",
+    "description": "Power a rotor and updraft to raise a slider through a shutter.",
+    "hint": "Move blue left into the switch and right onto the plate; the lift starts.",
+    "goal": [
+      480,
+      145,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          480,
+          70
+        ],
+        "fixed": true,
+        "rotor": {
+          "center": [
+            480,
+            90
+          ],
+          "radius": 20,
+          "phase": -1.570796,
+          "speed": 0.6
+        }
+      },
+      {
+        "p": [
+          480,
+          340
+        ],
+        "r": 16,
+        "target": true,
+        "rail": [
+          [
+            480,
+            120
+          ],
+          [
+            480,
+            350
+          ]
+        ]
+      },
+      {
+        "p": [
+          150,
+          400
+        ],
+        "r": 20,
+        "mass": 2
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 280,
+        "min": 270,
+        "max": 420
+      }
+    ],
+    "walls": [
+      [
+        330,
+        355,
+        20,
+        65
+      ]
+    ],
+    "fans": [
+      {
+        "rect": [
+          420,
+          120,
+          120,
+          300
+        ],
+        "force": [
+          0,
+          -800
+        ]
+      }
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "power",
+          "rect": [
+            220,
+            420,
+            105,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "switches": [
+        {
+          "id": "safety",
+          "rect": [
+            30,
+            385,
+            25,
+            35
+          ],
+          "mode": "once"
+        },
+        {
+          "id": "exit",
+          "rect": [
+            455,
+            225,
+            50,
+            20
+          ],
+          "mode": "once"
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "exit",
+          "rect": [
+            425,
+            200,
+            110,
+            18
+          ],
+          "offset": [
+            140,
+            0
+          ],
+          "speed": 220
+        }
+      ],
+      "bindings": [
+        {
+          "source": "fan_ready",
+          "kind": "fan",
+          "index": 0
+        },
+        {
+          "source": "fan_ready",
+          "kind": "rotor",
+          "index": 0
+        }
+      ],
+      "logic": [
+        {
+          "id": "fan_ready",
+          "op": "all",
+          "sources": [
+            "safety",
+            "power"
+          ]
+        }
+      ]
+    },
+    "solution": [
+      "Push blue left into the safety switch, then right onto the pressure plate.",
+      "The activated fan and rotor raise the target on its rail. Gold triggers the shutter and rises into the goal."
+    ],
+    "category": "Combination",
+    "preset": "Snappy"
+  },
+  {
+    "title": "The Transfer",
+    "category": "Advanced",
+    "preset": "Snappy",
+    "description": "Catch gold on one rope and move it over a second network.",
+    "hint": "Let gold fall, reel the blue carrier, then nudge gold toward the other rope.",
+    "goal": [
+      560,
+      160,
+      25
+    ],
+    "bodies": [
+      {
+        "p": [
+          220,
+          200
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          580,
+          250
+        ],
+        "r": 16,
+        "mass": 1,
+        "rail": [
+          [
+            580,
+            120
+          ],
+          [
+            580,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          580,
+          70
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          400,
+          120
+        ],
+        "r": 16,
+        "target": true
+      },
+      {
+        "p": [
+          480,
+          155
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          700,
+          155
+        ],
+        "r": 8,
+        "mass": 1,
+        "rail": [
+          [
+            700,
+            80
+          ],
+          [
+            700,
+            260
+          ]
+        ]
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 370,
+        "min": 350,
+        "max": 400
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "length": 180,
+        "min": 50,
+        "max": 250
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "length": 220,
+        "min": 210,
+        "max": 300
+      }
+    ],
+    "walls": [],
+    "solution": [
+      "Allow gold to land on the first network\u2019s rope.",
+      "Reel the first blue carrier and push gold toward the second rope and the goal."
+    ]
+  },
+  {
+    "title": "The Knot",
+    "description": "Coordinate two tethered networks and a relay to open the exit.",
+    "hint": "Extend each blue tether onto a pink plate; guide gold through the relay.",
+    "goal": [
+      655,
+      300,
+      35
+    ],
+    "bodies": [
+      {
+        "p": [
+          145,
+          110
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          145,
+          300
+        ],
+        "r": 15,
+        "target": true,
+        "rail": [
+          [
+            145,
+            300
+          ],
+          [
+            680,
+            300
+          ]
+        ]
+      },
+      {
+        "p": [
+          200,
+          400
+        ],
+        "r": 20,
+        "mass": 2,
+        "sticky": true,
+        "sticky_strength": 1000000
+      },
+      {
+        "p": [
+          650,
+          400
+        ],
+        "r": 20,
+        "mass": 2,
+        "sticky": true,
+        "sticky_strength": 1000000
+      },
+      {
+        "p": [
+          200,
+          330
+        ],
+        "fixed": true
+      },
+      {
+        "p": [
+          650,
+          330
+        ],
+        "fixed": true
+      }
+    ],
+    "ropes": [
+      {
+        "a": 0,
+        "b": 1,
+        "length": 190,
+        "min": 150,
+        "max": 550
+      },
+      {
+        "a": 4,
+        "b": 2,
+        "length": 70,
+        "min": 50,
+        "max": 120
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "length": 70,
+        "min": 50,
+        "max": 120
+      }
+    ],
+    "walls": [
+      [
+        0,
+        80,
+        800,
+        20
+      ],
+      [
+        370,
+        355,
+        20,
+        65
+      ],
+      [
+        490,
+        355,
+        20,
+        65
+      ]
+    ],
+    "mechanisms": {
+      "plates": [
+        {
+          "id": "left",
+          "rect": [
+            255,
+            420,
+            110,
+            10
+          ],
+          "threshold": 1.5
+        },
+        {
+          "id": "right",
+          "rect": [
+            510,
+            420,
+            100,
+            10
+          ],
+          "threshold": 1.5
+        }
+      ],
+      "doors": [
+        {
+          "id": "door",
+          "source": "both",
+          "rect": [
+            390,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        },
+        {
+          "id": "second",
+          "source": "relay",
+          "rect": [
+            540,
+            100,
+            22,
+            320
+          ],
+          "offset": [
+            0,
+            -340
+          ],
+          "speed": 220
+        }
+      ],
+      "logic": [
+        {
+          "id": "both",
+          "op": "all",
+          "sources": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "id": "relay",
+          "rect": [
+            455,
+            280,
+            24,
+            40
+          ],
+          "mode": "once"
+        }
+      ]
+    },
+    "solution": [
+      "Select the left blue weight and use S + D to move it onto its plate.",
+      "Select the right blue weight and use S + A to move it onto the other plate.",
+      "Select gold and use S + D to cross the first door, trigger the relay and pass the second door."
+    ],
+    "category": "Advanced",
+    "preset": "Snappy",
+    "adhesives": [
+      [
+        255,
+        420,
+        110,
+        10
+      ],
+      [
+        510,
+        420,
+        100,
+        10
+      ]
+    ]
+  }
+]

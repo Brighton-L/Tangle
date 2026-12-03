@@ -1,0 +1,112 @@
+[
+  {
+    "completed": false,
+    "finite": true,
+    "id": 21,
+    "seconds": 15.0,
+    "target_start": [
+      145.0,
+      300.0
+    ],
+    "title": "The Lock"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 22,
+    "seconds": 15.0,
+    "target_start": [
+      480.0,
+      340.0
+    ],
+    "title": "The Updraft Switch"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 23,
+    "seconds": 15.0,
+    "target_start": [
+      145.0,
+      300.0
+    ],
+    "title": "Double Key"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 24,
+    "seconds": 15.0,
+    "target_start": [
+      145.0,
+      300.0
+    ],
+    "title": "The Relay"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 25,
+    "seconds": 15.0,
+    "target_start": [
+      145.0,
+      300.0
+    ],
+    "title": "Two Weights"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 26,
+    "seconds": 15.0,
+    "target_start": [
+      480.0,
+      340.0
+    ],
+    "title": "Rising Signal"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 27,
+    "seconds": 15.0,
+    "target_start": [
+      655.0,
+      300.0
+    ],
+    "title": "Westbound"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 28,
+    "seconds": 15.0,
+    "target_start": [
+      145.0,
+      300.0
+    ],
+    "title": "Lower the Latch"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 29,
+    "seconds": 15.0,
+    "target_start": [
+      260.0,
+      300.0
+    ],
+    "title": "The High Arc"
+  },
+  {
+    "completed": false,
+    "finite": true,
+    "id": 30,
+    "seconds": 15.0,
+    "target_start": [
+      260.0,
+      260.0
+    ],
+    "title": "Elastic Return"
+  }
+]
